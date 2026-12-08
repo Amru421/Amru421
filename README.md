@@ -1,77 +1,69 @@
-# 💫 About Me
+# Hi, I'm Amrutha J S 👋
 
-I’m Amrutha, a passionate **Python Full-Stack Developer** exploring full-stack development, web technologies, **Generative AI, Agentic AI**, and emerging tech. I enjoy building practical projects, solving real-world problems, and continuously improving my skills every day.
+### Third-Year Information Science & Engineering Student | Web Development | Python | AI Projects
 
-## 🌐 Connect With Me
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_amrutha_shekhar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/amrutha-j-s-0b9844339?utm_source=chatgpt.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hitheshnaik55@gmail.com)
-
-## 💻 Tech Stack
-
-### Core Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Python Full-Stack Development
-![Python Full Stack](https://img.shields.io/badge/Python%20Full--Stack%20Development-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### Databases & Cloud
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-### CS & Practice
-![DSA](https://img.shields.io/badge/DSA-00599C?style=for-the-badge&logo=code&logoColor=white)
-![DBMS](https://img.shields.io/badge/DBMS-1572B6?style=for-the-badge&logo=database&logoColor=white)
-![Operating%20System](https://img.shields.io/badge/OS-000000?style=for-the-badge&logo=linux&logoColor=white)
-![DAA](https://img.shields.io/badge/DAA-232F3E?style=for-the-badge&logo=algorithm&logoColor=white)
-![Dynamic%20Programming](https://img.shields.io/badge/Dynamic%20Programming-00599C?style=for-the-badge&logo=matrix&logoColor=white)
-
-### AI & Emerging Tech
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6A5ACD?style=for-the-badge&logo=ai&logoColor=white)
-![Blockchain](https://img.shields.io/badge/Blockchain-121011?style=for-the-badge&logo=bitcoin&logoColor=white)
-![Excel%20with%20AI](https://img.shields.io/badge/Excel%20with%20AI-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+I'm a third-year **Information Science and Engineering (ISE)** student at **Malnad College of Engineering, Hassan**. I enjoy building practical web applications, Python projects, and AI-powered tools while continuously learning new technologies.
 
 ---
 
-## 📊 GitHub Stats
+## 👩‍💻 Introduction
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amru421&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+- 🎓 Pursuing B.E. in Information Science and Engineering
+- 💡 Interested in web development, Python, AI tools, and problem-solving
+- 🛠️ Building academic and practical projects
+- 🌱 Continuously improving my development and collaboration skills
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Amru421&theme=dark&hide_border=false)
+## 🧰 Technical Skills
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amru421&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+**Languages:** HTML5, CSS3, JavaScript, Python, C  
+**Framework:** Flask  
+**Tools:** Git, GitHub, Figma, AI productivity and development tools
+
+## 🚀 Featured Projects
+
+| Project | What it does |
+|---|---|
+| [Resume Analyzer](https://github.com/Amru421/resume-analyser-project) | Flask-based AI resume analysis for PDF and DOCX files |
+| [Little Steps – Childcare Platform](https://github.com/Amru421/Little-Steps-Trusted-24-7-Childcare-Platform) | Childcare discovery and booking-request platform with parent, provider, and admin workflows |
+| [BusBuddy – Smart Bus Assistance](https://github.com/Amru421/Bus-Buddy-Smart-Bus-Tracking-Student-Travel-Assistance) | Bus route search, schedules, simulated tracking, and passenger assistance |
+| [Post-Discharge Care Management](https://github.com/Amru421/post-discharge-system) | Educational AI-assisted patient follow-up and care-coordination prototype |
+| [Hackathon Registration Platform](https://github.com/Amru421/hackathon-register-platform.) | Platform concept for hackathon discovery, team management, and submissions |
+| [Blockchain-Based Voting System](https://github.com/Amru421/blockchain-based-voting-system) | Blockchain voting project |
+| [Radar System – IoT Mini Project](https://github.com/Amru421/RADAR-SYSTEM) | Sensor-based object detection and distance/angle visualization |
+| [Portfolio Website](https://github.com/Amru421/Portfolio-Website-Template) | Responsive portfolio website template |
+
+## 🌐 Live Project Demos
+
+Live deployment URLs are added only after a public demo is deployed and verified. The links above currently point to the project source repositories; they are not presented as live demos.
+
+## 📜 Certifications & Learning
+
+- IUCEE – Web Development and Frontend Development learning/workshops
+- NPTEL – Public Speaking course/exam participation
+- AI and productivity tools workshop – be10x
+- Jio AI Class – AI learning activities and project assignment
+- Blockchain workshop – Me Rise Foundation
+- Additional technical learning through workshops and online courses
+
+## 🎓 Education
+
+**Malnad College of Engineering, Hassan, Karnataka**  
+Bachelor of Engineering (B.E.) – Information Science and Engineering  
+Third Year
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amru421&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amru421&layout=compact&theme=tokyonight&hide_border=true)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Amru421&theme=tokyo-night&hide_border=true)
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Amrutha J S](https://www.linkedin.com/in/amrutha-j-s-0b9844339/)
+- **GitHub:** [@Amru421](https://github.com/Amru421)
 
 ---
 
-## 🚀 Current Focus
-
-- Learning advanced **Python Full-Stack Development**
-- Building practical and real-world projects
-- Exploring **Generative AI and Agentic AI**
-- Building AI-powered tools and applications
-- Strengthening DSA and system design fundamentals
-- Improving my problem-solving and development workflow
-
----
-
-[![Visitor Count](https://visitcount.itsvg.in/api?id=Amru421&icon=0&color=0)](https://visitcount.itsvg.in)
-
-> “Consistent learning beats occasional inspiration.”
+⭐ Thanks for visiting my profile! I'm always learning, building, and exploring new ideas.
